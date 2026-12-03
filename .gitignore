@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+
+/api/logs/
+/api/debug.txt
+/secure/firebase.json
+/sms_config.local.json
+
+*.log
+.DS_Store
